@@ -6,7 +6,7 @@ A SaaS job tracker that automatically pulls live listings matching your criteria
 
 ## Live URL
 
-[jobtracker.com](http://52.15.142.63) _(domain WIP)_
+[jobtracker.igrewal.tech](https://jobtracker.igrewal.tech)
 
 ## Architecture diagram
 
