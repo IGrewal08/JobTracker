@@ -41,7 +41,7 @@ export function RegisterForm() {
           <h5 style={{ color: 'var(--kanban-remove-hover)' }}>
             {error && <p>{error}</p>}
           </h5>
-          <h2 id={styles.mainHeader}>Create You Account</h2>
+          <h2 id={styles.mainHeader}>Create Your Account</h2>
           <form
             id={styles.register_from}
             onSubmit={handleSubmit}
